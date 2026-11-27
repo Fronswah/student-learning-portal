@@ -8,11 +8,11 @@ A desktop application where administrators and instructors manage **students, in
 courses, enrolments and grades, assignments and learning resources**. It is written in
 Python with advanced OOP, stores everything in **PostgreSQL**, and uses **PyQt6** (only) for the GUI.
 
-| Team member | Role |
+| Team member | Student Id |
 |---|---|
-| Francis Patrice Amara | Project lead, OOP models, database, GUI |
-| _Member 2 name_ | _add your contribution_ |
-| _Member 3 name_ | _add your contribution_ |
+| Francis Patrice Amara | 905005904 |
+| Kadijatu Bah | 905006112 |
+| Ericsson Johnson Conteh | 905004674 |
 
 ## Real-world problem (SDG 4 – Quality Education)
 
